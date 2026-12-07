@@ -124,7 +124,7 @@ export default function HomePage() {
               title: "Tailored Debt Structuring: Aligning amortization, interest-only periods, and loan covenants with sponsor hold strategies and corporate growth plans."
             },
             {
-              title: "Institutional Lender Access: Direct syndication and debt placement across our network of 150+ bank, private fund, and agency capital sources."
+              title: "Institutional Lender Access: Direct syndication and debt placement across our network of banks, private fund, and agency capital sources."
             },
             {
               title: "Accelerated Closing Management: Dedicated execution management achieving a 30 to 45-day average timeline from term sheet to final settlement."
