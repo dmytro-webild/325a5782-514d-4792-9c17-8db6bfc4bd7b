@@ -7,10 +7,10 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-particles="architecture" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarHudBar
-          brand="Occident Capital"
+          brand="Occident Capital Advisors"
           navItems={[
             {
-              name: "Capital Solutions",
+              name: "Debt Solutions",
               href: "#services"
             },
             {
@@ -18,16 +18,20 @@ export default function Layout() {
               href: "#about"
             },
             {
-              name: "Track Record",
+              name: "Execution Track Record",
               href: "#process"
             },
             {
-              name: "FAQs",
+              name: "Client Testimonials",
+              href: "#testimonial"
+            },
+            {
+              name: "Advisory FAQ",
               href: "#faq"
             }
           ]}
           primaryButton={{
-            text: "Contact Advisory",
+            text: "Request Debt Placement",
             href: "#contact"
           }}
         />
@@ -37,38 +41,46 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterFieldWordmark
-          brand="Occident Capital"
+          brand="Occident Capital Advisors"
           offices={[
             "500 Park Avenue, Suite 1200, New York, NY 10022",
             "Miami, FL"
           ]}
           columns={[
             {
-              title: "Company",
+              title: "Business Debt",
               links: [
                 {
-                  text: "About Us",
-                  href: "#about"
+                  text: "Corporate Growth Debt",
+                  href: "#services"
                 },
                 {
-                  text: "Track Record",
-                  href: "#process"
+                  text: "Owner-Occupied CRE",
+                  href: "#services"
                 },
                 {
-                  text: "Client Endorsements",
-                  href: "#testimonial"
+                  text: "Working Capital Lines",
+                  href: "#services"
+                },
+                {
+                  text: "Asset-Based Financing",
+                  href: "#services"
                 }
               ]
             },
             {
-              title: "Capital Solutions",
+              title: "CRE Debt Solutions",
               links: [
                 {
-                  text: "Bridge Loans",
+                  text: "CRE Acquisition & Bridge",
                   href: "#services"
                 },
                 {
-                  text: "Construction Financing",
+                  text: "Construction Debt Facilities",
+                  href: "#services"
+                },
+                {
+                  text: "Mezzanine & Preferred Equity",
                   href: "#services"
                 },
                 {
@@ -78,23 +90,31 @@ export default function Layout() {
               ]
             },
             {
-              title: "Advisory",
+              title: "Advisory & Firm",
               links: [
                 {
-                  text: "Debt Placement",
-                  href: "#services"
+                  text: "Underwriting Precision",
+                  href: "#about"
                 },
                 {
-                  text: "Equity Structuring",
-                  href: "#services"
+                  text: "Execution Metrics",
+                  href: "#process"
+                },
+                {
+                  text: "Client Impact & Reviews",
+                  href: "#testimonial"
+                },
+                {
+                  text: "Advisory FAQs",
+                  href: "#faq"
                 }
               ]
             },
             {
-              title: "Contact",
+              title: "Contact Advisory",
               links: [
                 {
-                  text: "Schedule Consultation",
+                  text: "Submit Debt Request",
                   href: "#contact"
                 },
                 {
@@ -106,8 +126,8 @@ export default function Layout() {
           ]}
           copyright="© 2026 Occident Capital Advisors. All rights reserved."
           backToTop="Back to top"
-          imageSrc="https://img.b2bpic.net/free-photo/aerial-view-streets-office-building-business-district_107420-95718.jpg"
-          imageAlt="Illuminated commercial skyscraper and office architecture at dusk"
+          imageSrc="https://img.b2bpic.net/free-photo/building-night_1127-3365.jpg"
+          imageAlt="Building in the night"
           ariaLabel="Site footer"
         />
       </footer>
