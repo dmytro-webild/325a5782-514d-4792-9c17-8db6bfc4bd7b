@@ -126,8 +126,8 @@ export default function Layout() {
           ]}
           copyright="© 2026 Occident Capital Advisors. All rights reserved."
           backToTop="Back to top"
-          imageSrc="photo://illuminated commercial skyscraper and office architecture at dusk"
-          imageAlt="Illuminated commercial skyscraper and office architecture at dusk"
+          imageSrc="https://img.b2bpic.net/free-photo/building-night_1127-3365.jpg"
+          imageAlt="Building in the night"
           ariaLabel="Site footer"
         />
       </footer>
