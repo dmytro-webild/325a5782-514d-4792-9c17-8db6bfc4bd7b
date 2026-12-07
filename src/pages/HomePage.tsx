@@ -41,10 +41,10 @@ export default function HomePage() {
               title: "Custom senior debt, asset-backed loans & recapitalizations for middle-market business owners"
             },
             {
-              title: "Ground-up construction loans, bridge facilities & preferred equity for commercial real estate developers"
+              title: "Ground-up construction loans & bridge facilities for commercial real estate developers"
             },
             {
-              title: "Direct access to over 150 institutional bank and non-bank debt capital partners nationwide"
+              title: "Direct access to institutional bank and non-bank debt capital partners nationwide"
             },
             {
               title: "Lender-grade financial modeling and disciplined underwriting ensuring rapid closing execution"
