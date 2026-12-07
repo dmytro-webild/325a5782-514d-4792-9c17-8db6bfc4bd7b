@@ -70,43 +70,43 @@ export default function HomePage() {
             {
               label: "CRE Investors & Developers",
               title: "CRE Bridge & Acquisition Loans",
-              imageSrc: "photo://modern commercial real estate highrise building",
-              imageAlt: "Modern commercial real estate office building",
+              imageSrc: "https://img.b2bpic.net/free-photo/bottom-view-modern-buildings_1112-805.jpg",
+              imageAlt: "Bottom view of modern buildings",
               description: "Flexible short-term bridge debt and acquisition loans for value-add commercial properties, portfolio repositioning, and rapid transaction execution."
             },
             {
               label: "Business Owners",
               title: "Corporate Debt & Growth Capital",
-              imageSrc: "photo://corporate business executives in modern glass boardroom",
-              imageAlt: "Corporate business executive team reviewing strategic growth financing",
+              imageSrc: "https://img.b2bpic.net/free-photo/executives-reflected-tablet_1098-3614.jpg",
+              imageAlt: "Executives reflected on the tablet",
               description: "Senior term loans, working capital facilities, asset-based lending, and recapitalizations to fund middle-market business expansion and equipment."
             },
             {
               label: "CRE Developers",
               title: "Ground-Up Construction Debt Facilities",
-              imageSrc: "photo://commercial building construction site with cranes",
-              imageAlt: "Commercial real estate construction site with tower cranes and modern structural framing",
+              imageSrc: "https://img.b2bpic.net/free-photo/park-lujiazui-financial-centre_1127-3321.jpg",
+              imageAlt: "park in lujiazui financial centre",
               description: "Structured debt facilities with flexible draw schedules and interest-only periods for ground-up commercial, industrial, and multi-family developments."
             },
             {
               label: "Business Owners",
               title: "Owner-Occupied Real Estate Financing",
-              imageSrc: "photo://modern industrial commercial warehouse exterior",
-              imageAlt: "Modern commercial industrial warehouse and corporate operating facility",
+              imageSrc: "https://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13631.jpg",
+              imageAlt: "Photo of metal texture pattern",
               description: "Long-term fixed-rate financing for operating business owners purchasing, constructing, or refinancing their own commercial facilities."
             },
             {
               label: "CRE Investors & Developers",
               title: "Mezzanine Debt & Preferred Equity",
-              imageSrc: "photo://architectural glass skyscraper facing blue sky",
-              imageAlt: "Architectural glass skyscraper reflecting sky and city center",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-exterior-building-architecture-with-window-pattern_74190-7349.jpg",
+              imageAlt: "Beautiful exterior building and architecture with window pattern",
               description: "Subordinated debt and gap equity to stretch overall leverage, reduce equity requirements, and complete complex capital stacks."
             },
             {
               label: "Business & Real Estate",
               title: "Permanent Debt & Portfolio Refinancing",
-              imageSrc: "photo://financial district skyscrapers at dusk",
-              imageAlt: "Illuminated financial district skyline and corporate headquarters",
+              imageSrc: "https://img.b2bpic.net/free-photo/montreal-river-dusk-with-city-lights-urban-buildings_649448-4602.jpg",
+              imageAlt: "Montreal over river at dusk with city lights and urban buildings",
               description: "Long-term, low-cost debt refinancing to optimize debt service, lock in favorable interest rates, and unlock liquidity for operating companies and real estate portfolios."
             }
           ]}
@@ -142,29 +142,29 @@ export default function HomePage() {
               quote: "Occident Capital Advisors structured a $42M construction debt facility for our multi-family development in Miami. Their underwriting precision and lender access were exceptional.",
               name: "Marcus Vance",
               role: "Managing Principal, Apex Urban Development",
-              imageSrc: "photo://portrait of commercial real estate developer principal",
-              imageAlt: "Marcus Vance, Managing Principal at Apex Urban Development"
+              imageSrc: "https://img.b2bpic.net/free-photo/professional-businesswoman_23-2147702114.jpg",
+              imageAlt: "Professional businesswoman"
             },
             {
               quote: "As an expanding logistics operating business, we needed $18M in growth debt and working capital. Occident secured flexible terms that preserved our equity and accelerated our roadmap.",
               name: "Elena Rostova",
               role: "CEO, Nexa Logistics & Distribution",
-              imageSrc: "photo://portrait of confident female CEO business leader",
-              imageAlt: "Elena Rostova, CEO of Nexa Logistics"
+              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-attractive-businesswoman-crossing-arms_1262-4724.jpg",
+              imageAlt: "Cheerful attractive businesswoman crossing arms"
             },
             {
               quote: "When we required urgent bridge financing to complete a time-sensitive 1031 exchange acquisition, Occident delivered competitive terms and closed the loan in 22 days.",
               name: "David Sterling",
               role: "Founder, Sterling Commercial Realty",
-              imageSrc: "photo://portrait of real estate investor founder",
-              imageAlt: "David Sterling, Founder of Sterling Commercial Realty"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-male-real-estate-agent_23-2150164689.jpg",
+              imageAlt: "Portrait of male real estate agent"
             },
             {
               quote: "Occident structured owner-occupied commercial debt for our manufacturing facility purchase, reducing our annual debt service by 180 bps while securing long-term fixed financing.",
               name: "Sarah Jenkins",
               role: "CFO, Summit Precision Manufacturing",
-              imageSrc: "photo://portrait of female corporate executive CFO",
-              imageAlt: "Sarah Jenkins, CFO of Summit Precision Manufacturing"
+              imageSrc: "https://img.b2bpic.net/free-photo/smiley-woman-table-holding-glasses_23-2148317290.jpg",
+              imageAlt: "Smiley woman at table holding glasses"
             }
           ]}
         />
