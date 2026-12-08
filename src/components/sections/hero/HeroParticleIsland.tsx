@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import { animate, motion, useMotionValue, useReducedMotion, useScroll, useTransform } from "motion/react";
 import CornerTicks from "@/components/kit/CornerTicks";
 import ParticleBlock from "@/components/kit/ParticleBlock";
-import GradientBarsBackground from "@/components/backgrounds/GradientBarsBackground";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
 type Button = { text: string; href: string };
@@ -67,7 +66,6 @@ const HeroParticleIsland = ({
         className="pointer-events-none absolute inset-0"
         style={{ background: "radial-gradient(90% 55% at 62% 58%, color-mix(in oklab, var(--deep), var(--accent) 10%) 0%, color-mix(in oklab, var(--deep), black 15%) 32%, color-mix(in oklab, var(--deep), black 55%) 62%, color-mix(in oklab, var(--deep), black 72%) 100%)" }}
       />
-      <GradientBarsBackground />
       <ParticleBlock role="hero" delay={introDelay} fitTo="[data-particle-anchor]" className="absolute inset-0" />
       <div className="relative mx-auto flex h-full w-[var(--container)] flex-col pt-[clamp(5.5rem,13svh,7.5rem)] pb-[clamp(1.5rem,4svh,2.5rem)] lg:pt-[clamp(6rem,14svh,8.5rem)]">
         <div data-particle-text className="relative z-[1] flex flex-col items-start">
