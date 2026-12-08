@@ -41,8 +41,8 @@ const FooterFieldWordmark = ({
   ],
   copyright = "2026 Occident Capital Advisors. All rights reserved",
   backToTop = "Back to top",
-  imageSrc = "https://images.pexels.com/photos/2108845/pexels-photo-2108845.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/metal-elements-bridge-wooden-floor_1321-1729.jpg",
+  imageAlt = "metal elements of the bridge and wooden floor",
   ariaLabel = "Site footer",
   className,
 }: FooterFieldWordmarkProps) => {
