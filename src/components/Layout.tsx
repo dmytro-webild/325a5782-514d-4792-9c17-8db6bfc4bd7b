@@ -123,7 +123,7 @@ export default function Layout() {
                   href: "#contact"
                 },
                 {
-                  text: "contact@occidentcap.com",
+                  text: "",
                   href: "mailto:contact@occidentcap.com"
                 }
               ]
