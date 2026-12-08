@@ -75,10 +75,10 @@ const NavbarHudBar = ({
         style={{ y }}
         className="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-transparent text-deep-foreground transition-[background-color,border-color] duration-500 data-[solid]:border-[color-mix(in_srgb,var(--deep-foreground)_14%,transparent)] data-[solid]:bg-[color-mix(in_srgb,var(--deep)_95%,transparent)] data-[solid]:backdrop-blur-[12px] [--foreground:var(--deep-foreground)] [--primary:var(--deep-foreground)] [--primary-foreground:var(--deep)]"
       >
-        <div className="mx-auto flex h-[4rem] w-[var(--container)] items-center justify-between gap-[var(--gap)] lg:h-[4.5rem]">
+        <div className="mx-auto flex h-[4.75rem] w-[var(--container)] items-center justify-between gap-[var(--gap)] lg:h-[5.5rem]">
           <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.625rem]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2rem] lg:h-[2.35rem] w-auto max-w-[14rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.75rem] lg:h-[3.5rem] w-auto max-w-[18rem] lg:max-w-[22rem] object-contain" />
             ) : (
               <>
                 <div aria-hidden="true" className="grid size-[1.375rem] place-items-center rounded-full border border-deep-foreground">
@@ -136,9 +136,9 @@ const NavbarHudBar = ({
             transition={{ duration: 0.7, ease }}
             className="fixed inset-0 z-[70] flex flex-col bg-deep px-[var(--gutter)] pb-[var(--gutter)] text-deep-foreground [--foreground:var(--deep-foreground)] [--primary:var(--deep-foreground)] [--primary-foreground:var(--deep)] min-[94.5rem]:hidden"
           >
-            <div className="flex h-[4rem] shrink-0 items-center justify-between">
+            <div className="flex h-[4.75rem] shrink-0 items-center justify-between">
               {logoSrc ? (
-                <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.75rem] w-auto max-w-[12rem] object-contain" />
+                <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2.35rem] sm:h-[2.75rem] w-auto max-w-[16rem] object-contain" />
               ) : (
                 <p className="truncate text-[length:1.125rem] font-medium leading-none tracking-[-0.04em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
               )}
