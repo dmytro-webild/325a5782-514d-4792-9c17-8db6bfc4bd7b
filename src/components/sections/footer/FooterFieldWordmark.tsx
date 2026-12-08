@@ -17,6 +17,7 @@ type FooterFieldWordmarkProps = {
   showWordmark?: boolean;
   logoSrc?: string;
   offices?: string[];
+  description?: string;
   disclaimer?: string;
   columns?: FooterColumn[];
   copyright?: string;
@@ -32,6 +33,7 @@ const FooterFieldWordmark = ({
   showWordmark = false,
   logoSrc,
   offices = ["500 Park Ave, New York, NY"],
+  description,
   disclaimer,
   columns = [
     { title: "Company", links: [{ text: "About", href: "#about" }, { text: "Contact", href: "#contact" }] },
@@ -132,12 +134,19 @@ const FooterFieldWordmark = ({
               transition={{ duration: kit.base, ease: kit.ease, delay: 0.2 }}
               className="grid grid-cols-1 gap-x-[var(--gap)] gap-y-10 pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
             >
-              <div className="flex min-w-0 flex-col">
-                {offices.filter(Boolean).map((office, index) => (
-                  <p key={index} className="text-base lg:text-lg font-medium leading-[1.35] tracking-[-0.01em] [overflow-wrap:anywhere]">
-                    {office}
+              <div className="flex min-w-0 flex-col gap-3">
+                <div className="flex flex-col">
+                  {offices.filter(Boolean).map((office, index) => (
+                    <p key={index} className="text-base lg:text-lg font-medium leading-[1.35] tracking-[-0.01em] [overflow-wrap:anywhere]">
+                      {office}
+                    </p>
+                  ))}
+                </div>
+                {description && (
+                  <p className="text-sm lg:text-base font-normal leading-relaxed text-accent/80 [overflow-wrap:anywhere]">
+                    {description}
                   </p>
-                ))}
+                )}
               </div>
               <div className="grid min-w-0 grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
                 {columns.map((column, index) => (
