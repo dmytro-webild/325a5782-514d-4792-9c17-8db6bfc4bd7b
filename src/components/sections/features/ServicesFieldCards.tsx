@@ -13,22 +13,22 @@ const defaultItems: ServiceItem[] = [
   {
     label: "CRE Investors & Developers",
     title: "CRE Bridge & Acquisition Loans",
-    imageSrc: "https://img.b2bpic.net/free-photo/skyscrapers-from-low-angle-view_1359-159.jpg",
-    imageAlt: "Skyscrapers from a low angle view",
+    imageSrc: "https://img.b2bpic.net/free-photo/scene-construction-site-with-equipment_23-2151317287.jpg",
+    imageAlt: "Scene of construction site with equipment",
     description: "Flexible short-term bridge debt and acquisition loans for value-add commercial properties, portfolio repositioning, and rapid transaction execution.",
   },
   {
     label: "Business Owners",
     title: "Corporate Debt & Growth Capital",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-businessman-working-with-his-tablet_1134-588.jpg",
-    imageAlt: "Close-up of businessman working with his tablet",
+    imageSrc: "https://img.b2bpic.net/free-photo/group-male-architect-preparing-blueprint-office_23-2147839869.jpg",
+    imageAlt: "Group of male architect preparing blueprint in office",
     description: "Senior term loans, working capital facilities, asset-based lending, and recapitalizations to fund middle-market business expansion and equipment.",
   },
   {
     label: "CRE Developers",
     title: "Ground-Up Construction Debt Facilities",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-city_1127-3352.jpg",
-    imageAlt: "Beautiful city",
+    imageSrc: "https://img.b2bpic.net/free-photo/empty-building_1127-2049.jpg",
+    imageAlt: "Empty building",
     description: "Structured debt facilities with flexible draw schedules and interest-only periods for ground-up commercial, industrial, and multi-family developments.",
   },
   {
@@ -41,15 +41,15 @@ const defaultItems: ServiceItem[] = [
   {
     label: "CRE Investors & Developers",
     title: "Mezzanine Debt & Preferred Equity",
-    imageSrc: "https://img.b2bpic.net/free-photo/detail-shot-patterned-wall_1359-993.jpg",
-    imageAlt: "Detail shot of patterned wall",
+    imageSrc: "https://img.b2bpic.net/free-photo/corporate-businessmen-shaking-hands_53876-31495.jpg",
+    imageAlt: "Corporate businessmen shaking hands",
     description: "Subordinated debt and gap equity to stretch overall leverage, reduce equity requirements, and complete complex capital stacks.",
   },
   {
     label: "Business & Real Estate",
     title: "Permanent Debt & Portfolio Refinancing",
-    imageSrc: "https://img.b2bpic.net/free-photo/new-york-city-manhattan-skyline_649448-465.jpg",
-    imageAlt: "NEW YORK CITY MANHATTAN SKYLINE",
+    imageSrc: "https://img.b2bpic.net/free-photo/outdoors-blue-new-downtown-building_1112-963.jpg",
+    imageAlt: "outdoors blue new downtown building",
     description: "Long-term, low-cost debt refinancing to optimize debt service, lock in favorable interest rates, and unlock liquidity for operating companies and real estate portfolios.",
   },
 ];

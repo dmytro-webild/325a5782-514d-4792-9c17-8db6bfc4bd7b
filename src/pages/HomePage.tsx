@@ -67,43 +67,43 @@ export default function HomePage() {
             {
               label: "CRE Investors & Developers",
               title: "CRE Bridge & Acquisition Loans",
-              imageSrc: "https://img.b2bpic.net/free-photo/bottom-view-modern-buildings_1112-805.jpg",
-              imageAlt: "Bottom view of modern buildings",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-architecture-office-building-skyscraper-with-window-glass-pattern_74190-7342.jpg",
+              imageAlt: "Beautiful architecture office building skyscraper with window glass pattern",
               description: "Flexible short-term bridge debt and acquisition loans for value-add commercial properties, portfolio repositioning, and rapid transaction execution."
             },
             {
               label: "Business Owners",
               title: "Corporate Debt & Growth Capital",
-              imageSrc: "https://img.b2bpic.net/free-photo/executives-reflected-tablet_1098-3614.jpg",
-              imageAlt: "Executives reflected on the tablet",
+              imageSrc: "https://img.b2bpic.net/free-photo/two-women-professional-architects-holding-blueprints-colleagues-holding-laptop-looking-construction-plans-group-focused-architectural-engineers-analyzing-white-foam-scale-model_482257-30252.jpg",
+              imageAlt: "Two women professional architects holding blueprints next to colleagues holding laptop looking at construction plans. Gr",
               description: "Senior term loans, working capital facilities, asset-based lending, and recapitalizations to fund middle-market business expansion and equipment."
             },
             {
               label: "CRE Developers",
               title: "Ground-Up Construction Debt Facilities",
-              imageSrc: "https://img.b2bpic.net/free-photo/park-lujiazui-financial-centre_1127-3321.jpg",
-              imageAlt: "park in lujiazui financial centre",
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-tokyo-street-background_23-2149394918.jpg",
+              imageAlt: "Modern tokyo street background",
               description: "Structured debt facilities with flexible draw schedules and interest-only periods for ground-up commercial, industrial, and multi-family developments."
             },
             {
               label: "Business Owners",
               title: "Owner-Occupied Real Estate Financing",
-              imageSrc: "https://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13631.jpg",
-              imageAlt: "Photo of metal texture pattern",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-white-wooden-building-clear-blue-sky_181624-6300.jpg",
+              imageAlt: "Beautiful white wooden building under the clear blue sky",
               description: "Long-term fixed-rate financing for operating business owners purchasing, constructing, or refinancing their own commercial facilities."
             },
             {
               label: "CRE Investors & Developers",
               title: "Mezzanine Debt & Preferred Equity",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-exterior-building-architecture-with-window-pattern_74190-7349.jpg",
-              imageAlt: "Beautiful exterior building and architecture with window pattern",
+              imageSrc: "https://img.b2bpic.net/free-photo/group-business-people-huddled-around-table-working_329181-17080.jpg",
+              imageAlt: "Group of business people huddled around table working",
               description: "Subordinated debt and gap equity to stretch overall leverage, reduce equity requirements, and complete complex capital stacks."
             },
             {
               label: "Business & Real Estate",
               title: "Permanent Debt & Portfolio Refinancing",
-              imageSrc: "https://img.b2bpic.net/free-photo/montreal-river-dusk-with-city-lights-urban-buildings_649448-4602.jpg",
-              imageAlt: "Montreal over river at dusk with city lights and urban buildings",
+              imageSrc: "https://img.b2bpic.net/free-photo/new-york-cityscape-with-copy-space_23-2148287817.jpg",
+              imageAlt: "New york cityscape with copy-space",
               description: "Long-term, low-cost debt refinancing to optimize debt service, lock in favorable interest rates, and unlock liquidity for operating companies and real estate portfolios."
             }
           ]}
@@ -139,29 +139,29 @@ export default function HomePage() {
               quote: "Occident Capital Advisors structured a $42M construction debt facility for our multi-family development in Miami. Their underwriting precision and lender access were exceptional.",
               name: "Marcus Vance",
               role: "Managing Principal, Apex Urban Development",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-businessman-happy-expression_1194-1675.jpg",
-              imageAlt: "young businessman happy expression"
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-happy-middle-aged-business-leader_1262-4823.jpg",
+              imageAlt: "Closeup of Happy Middle-aged Business Leader"
             },
             {
               quote: "As an expanding logistics operating business, we needed $18M in growth debt and working capital. Occident secured flexible terms that preserved our equity and accelerated our roadmap.",
               name: "Elena Rostova",
               role: "CEO, Nexa Logistics & Distribution",
-              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-attractive-businesswoman-crossing-arms_1262-4724.jpg",
-              imageAlt: "Cheerful attractive businesswoman crossing arms"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-businesswoman-standing-workplace-office_23-2148029238.jpg",
+              imageAlt: "Portrait of a smiling young businesswoman standing at workplace in the office"
             },
             {
               quote: "When we required urgent bridge financing to complete a time-sensitive 1031 exchange acquisition, Occident delivered competitive terms and closed the loan in 22 days.",
               name: "David Sterling",
               role: "Founder, Sterling Commercial Realty",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-male-real-estate-agent_23-2150164689.jpg",
-              imageAlt: "Portrait of male real estate agent"
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-businessman-using-touchpad-while-relaxing-staircase-looking-camera_637285-10976.jpg",
+              imageAlt: "Happy businessman using touchpad while relaxing on staircase and looking at camera"
             },
             {
               quote: "Occident structured owner-occupied commercial debt for our manufacturing facility purchase, reducing our annual debt service by 180 bps while securing long-term fixed financing.",
               name: "Sarah Jenkins",
               role: "CFO, Summit Precision Manufacturing",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiley-woman-table-holding-glasses_23-2148317290.jpg",
-              imageAlt: "Smiley woman at table holding glasses"
+              imageSrc: "https://img.b2bpic.net/free-photo/office-teamwork-session_482257-120255.jpg",
+              imageAlt: "Office teamwork session"
             }
           ]}
         />
