@@ -6,6 +6,7 @@ import { motion } from "motion/react";
 type FitWordmarkProps = {
   words: string[];
   heightRatio?: number;
+  maxFontSize?: number;
   rise?: { delay: number; stagger?: number };
   keepCase?: boolean;
   className?: string;
@@ -14,7 +15,7 @@ type FitWordmarkProps = {
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const GAP = 0.28;
 
-export default function FitWordmark({ words, heightRatio = 0.24, rise, keepCase = false, className }: FitWordmarkProps) {
+export default function FitWordmark({ words, heightRatio = 0.24, maxFontSize, rise, keepCase = false, className }: FitWordmarkProps) {
   const ref = useRef<HTMLDivElement>(null);
   const parts = words.filter((w) => w.trim());
   const key = parts.join("|");
@@ -39,7 +40,10 @@ export default function FitWordmark({ words, heightRatio = 0.24, rise, keepCase 
       const ink = inkTop + inkBottom;
       const wordsEm = marks.reduce((sum, mark) => sum + mark.offsetWidth, 0) / current;
       const room = Math.min(Math.max(innerHeight, 560) * heightRatio, width * 0.3);
-      const size = Math.min(width / (wordsEm + GAP * (marks.length - 1)), room / ink);
+      let size = Math.min(width / (wordsEm + GAP * (marks.length - 1)), room / ink);
+      if (maxFontSize && size > maxFontSize) {
+        size = maxFontSize;
+      }
       el.style.fontSize = `${Math.floor(size * 10) / 10}px`;
       el.style.setProperty("--fit-lh", `${ascent + descent}`);
       el.style.setProperty("--fit-top", `${inkTop - ascent + 0.02}em`);
@@ -58,7 +62,7 @@ export default function FitWordmark({ words, heightRatio = 0.24, rise, keepCase 
       document.fonts?.removeEventListener("loadingdone", fit);
       removeEventListener("resize", fit);
     };
-  }, [key, heightRatio, keepCase]);
+  }, [key, heightRatio, maxFontSize, keepCase]);
 
   if (!parts.length) return null;
 
