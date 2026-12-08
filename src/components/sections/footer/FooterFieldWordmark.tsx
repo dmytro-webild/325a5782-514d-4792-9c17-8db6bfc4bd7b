@@ -14,6 +14,7 @@ type FooterColumn = { title?: string; links: FooterLink[] };
 
 type FooterFieldWordmarkProps = {
   brand?: string;
+  showWordmark?: boolean;
   logoSrc?: string;
   offices?: string[];
   columns?: FooterColumn[];
@@ -27,6 +28,7 @@ type FooterFieldWordmarkProps = {
 
 const FooterFieldWordmark = ({
   brand = "mossline",
+  showWordmark = false,
   logoSrc,
   offices = ["Portland, Oregon", "Bend, Oregon"],
   columns = [
@@ -106,13 +108,15 @@ const FooterFieldWordmark = ({
                 <img src={logoSrc} alt={brand} className="h-10 lg:h-12 w-auto object-contain max-w-[18rem]" />
               </motion.div>
             )}
-            <motion.div
-              initial={reduce ? false : { clipPath: "inset(100% 0% 0% 0%)", y: "6%" }}
-              animate={shown ? { clipPath: "inset(0% 0% 0% 0%)", y: "0%" } : undefined}
-              transition={{ duration: kit.slow, ease: kit.ease }}
-            >
-              <FitWordmark words={[brand]} heightRatio={0.12} maxFontSize={52} className="text-accent [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] tracking-[-0.04em]" />
-            </motion.div>
+            {showWordmark && brand && (
+              <motion.div
+                initial={reduce ? false : { clipPath: "inset(100% 0% 0% 0%)", y: "6%" }}
+                animate={shown ? { clipPath: "inset(0% 0% 0% 0%)", y: "0%" } : undefined}
+                transition={{ duration: kit.slow, ease: kit.ease }}
+              >
+                <FitWordmark words={[brand]} heightRatio={0.12} maxFontSize={52} className="text-accent [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] tracking-[-0.04em]" />
+              </motion.div>
+            )}
             <motion.div
               aria-hidden="true"
               initial={reduce ? false : { scaleX: 0 }}
