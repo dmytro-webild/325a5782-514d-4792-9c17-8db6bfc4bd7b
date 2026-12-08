@@ -108,10 +108,6 @@ export default function Layout() {
                 {
                   text: "Client Impact & Reviews",
                   href: "#testimonial"
-                },
-                {
-                  text: "Advisory FAQs",
-                  href: "#faq"
                 }
               ]
             },
@@ -123,7 +119,11 @@ export default function Layout() {
                   href: "#contact"
                 },
                 {
-                  text: "",
+                  text: "Advisory FAQs",
+                  href: "#faq"
+                },
+                {
+                  text: "contact@occidentcap.com",
                   href: "mailto:contact@occidentcap.com"
                 }
               ]
