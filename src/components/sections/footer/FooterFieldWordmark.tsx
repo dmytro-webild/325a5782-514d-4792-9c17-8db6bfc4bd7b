@@ -17,6 +17,7 @@ type FooterFieldWordmarkProps = {
   showWordmark?: boolean;
   logoSrc?: string;
   offices?: string[];
+  disclaimer?: string;
   columns?: FooterColumn[];
   copyright?: string;
   backToTop?: string;
@@ -31,6 +32,7 @@ const FooterFieldWordmark = ({
   showWordmark = false,
   logoSrc,
   offices = ["500 Park Ave, New York, NY"],
+  disclaimer,
   columns = [
     { title: "Company", links: [{ text: "About", href: "#about" }, { text: "Contact", href: "#contact" }] },
     { title: "Solutions", links: [{ text: "CRE Debt", href: "#services" }, { text: "Corporate Debt", href: "#services" }] },
@@ -136,6 +138,25 @@ const FooterFieldWordmark = ({
                     {office}
                   </p>
                 ))}
+                {disclaimer && (
+                  <p className="mt-4 text-xs lg:text-xs leading-relaxed text-accent/60 [overflow-wrap:anywhere]">
+                    {disclaimer.includes("www.nmlsconsumeraccess.org") ? (
+                      <>
+                        {disclaimer.replace("www.nmlsconsumeraccess.org", "").trim()}{" "}
+                        <a
+                          href="https://www.nmlsconsumeraccess.org"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline transition-opacity hover:opacity-80"
+                        >
+                          www.nmlsconsumeraccess.org
+                        </a>
+                      </>
+                    ) : (
+                      disclaimer
+                    )}
+                  </p>
+                )}
               </div>
               <div className="grid min-w-0 grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
                 {columns.map((column, index) => (
