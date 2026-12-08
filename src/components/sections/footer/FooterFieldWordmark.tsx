@@ -27,17 +27,17 @@ type FooterFieldWordmarkProps = {
 };
 
 const FooterFieldWordmark = ({
-  brand = "mossline",
+  brand = "Occident Capital Advisors",
   showWordmark = false,
   logoSrc,
-  offices = ["Portland, Oregon", "Bend, Oregon"],
+  offices = ["500 Park Ave, New York, NY"],
   columns = [
     { title: "Company", links: [{ text: "About", href: "#about" }, { text: "Contact", href: "#contact" }] },
-    { title: "Solutions", links: [{ text: "Carbon audits", href: "#services" }, { text: "Water quality", href: "#services" }] },
-    { title: "Technology", links: [{ text: "Field sensors", href: "#process" }, { text: "Dashboard", href: "#process" }] },
-    { title: "Social", links: [{ text: "LinkedIn", href: "#" }, { text: "Instagram", href: "#" }] },
+    { title: "Solutions", links: [{ text: "CRE Debt", href: "#services" }, { text: "Corporate Debt", href: "#services" }] },
+    { title: "Execution", links: [{ text: "Process", href: "#process" }, { text: "FAQ", href: "#faq" }] },
+    { title: "Advisory", links: [{ text: "Track Record", href: "#testimonial" }, { text: "Terms", href: "#contact" }] },
   ],
-  copyright = "2025 Mossline. All rights reserved",
+  copyright = "2026 Occident Capital Advisors. All rights reserved",
   backToTop = "Back to top",
   imageSrc = "https://images.pexels.com/photos/2108845/pexels-photo-2108845.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "",
