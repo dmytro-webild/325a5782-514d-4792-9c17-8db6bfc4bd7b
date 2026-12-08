@@ -99,14 +99,14 @@ const FooterFieldWordmark = ({
               animate={shown ? { clipPath: "inset(0% 0% 0% 0%)", y: "0%" } : undefined}
               transition={{ duration: kit.slow, ease: kit.ease }}
             >
-              <FitWordmark words={[brand]} heightRatio={0.26} className="text-accent [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] tracking-[-0.06em]" />
+              <FitWordmark words={[brand]} heightRatio={0.12} maxFontSize={52} className="text-accent [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] tracking-[-0.04em]" />
             </motion.div>
             <motion.div
               aria-hidden="true"
               initial={reduce ? false : { scaleX: 0 }}
               animate={shown ? { scaleX: 1 } : undefined}
               transition={{ duration: kit.slow, ease: kit.ease, delay: 0.3 }}
-              className="mt-[clamp(3rem,8vw,7.5rem)] h-px origin-left bg-accent/70"
+              className="mt-[clamp(2rem,4vw,3.5rem)] h-px origin-left bg-accent/70"
             />
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 16 }}
