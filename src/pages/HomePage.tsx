@@ -24,8 +24,8 @@ export default function HomePage() {
             text: "Explore Debt Solutions",
             href: "#services"
           }}
-          readoutValue={5.2}
-          readoutUnit="$B+"
+          readoutValue={5}
+          readoutUnit="$1B+"
           readoutCaption="Commercial debt placed across business & CRE assets"
           scrollHint="Scroll to explore"
           introDelay={1.4}
