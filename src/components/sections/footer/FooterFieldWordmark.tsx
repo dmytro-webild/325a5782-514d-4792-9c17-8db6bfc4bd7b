@@ -153,7 +153,7 @@ const FooterFieldWordmark = ({
                   <div key={index} className="flex min-w-0 flex-col gap-3">
                     {column.title && <p className="font-mono text-[length:var(--text-label)] font-medium uppercase leading-[1.2] text-accent/50">{column.title}</p>}
                     <ul className="flex flex-col gap-3">
-                      {column.links.map((link, i) => (
+                      {column.links.filter((link) => Boolean(link.text)).map((link, i) => (
                         <li key={i}>
                           <a href={link.href ?? "#"} className="font-mono text-[length:var(--text-label)] uppercase leading-[1.2] [overflow-wrap:anywhere] transition-opacity duration-[var(--dur-fast)] hover:opacity-70">
                             {link.text}
