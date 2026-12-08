@@ -142,8 +142,8 @@ export default function HomePage() {
               quote: "Occident Capital Advisors structured a $42M construction debt facility for our multi-family development in Miami. Their underwriting precision and lender access were exceptional.",
               name: "Marcus Vance",
               role: "Managing Principal, Apex Urban Development",
-              imageSrc: "https://img.b2bpic.net/free-photo/professional-businesswoman_23-2147702114.jpg",
-              imageAlt: "Professional businesswoman"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-businessman-happy-expression_1194-1675.jpg",
+              imageAlt: "young businessman happy expression"
             },
             {
               quote: "As an expanding logistics operating business, we needed $18M in growth debt and working capital. Occident secured flexible terms that preserved our equity and accelerated our roadmap.",
