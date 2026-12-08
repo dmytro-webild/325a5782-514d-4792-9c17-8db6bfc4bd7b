@@ -103,9 +103,9 @@ const FooterFieldWordmark = ({
                 initial={reduce ? false : { opacity: 0, y: 10 }}
                 animate={shown ? { opacity: 1, y: 0 } : undefined}
                 transition={{ duration: kit.base, ease: kit.ease }}
-                className="mb-4"
+                className="mb-2 lg:mb-3"
               >
-                <img src={logoSrc} alt={brand} className="h-10 lg:h-12 w-auto object-contain max-w-[18rem]" />
+                <img src={logoSrc} alt={brand} className="h-16 lg:h-20 w-auto object-contain max-w-[24rem]" />
               </motion.div>
             )}
             {showWordmark && brand && (
@@ -122,7 +122,7 @@ const FooterFieldWordmark = ({
               initial={reduce ? false : { scaleX: 0 }}
               animate={shown ? { scaleX: 1 } : undefined}
               transition={{ duration: kit.slow, ease: kit.ease, delay: 0.3 }}
-              className="mt-[clamp(2rem,4vw,3.5rem)] h-px origin-left bg-accent/70"
+              className="mt-2 lg:mt-3 h-px origin-left bg-accent/70"
             />
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 16 }}
