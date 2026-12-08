@@ -153,7 +153,7 @@ export default function HomePage() {
               quote: "When we required urgent bridge financing to complete a time-sensitive 1031 exchange acquisition, Occident delivered competitive terms and closed the loan in 22 days.",
               name: "David Sterling",
               role: "Founder, Sterling Commercial Realty",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-male-real-estate-agent_23-2150164689.jpg",
+              imageSrc: "https://images.pexels.com/photos/7693691/pexels-photo-7693691.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7693691",
               imageAlt: "Portrait of male real estate agent"
             },
             {
