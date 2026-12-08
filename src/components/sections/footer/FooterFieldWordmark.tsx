@@ -103,9 +103,9 @@ const FooterFieldWordmark = ({
                 initial={reduce ? false : { opacity: 0, y: 10 }}
                 animate={shown ? { opacity: 1, y: 0 } : undefined}
                 transition={{ duration: kit.base, ease: kit.ease }}
-                className="mb-2"
+                className="mb-4"
               >
-                <img src={logoSrc} alt={brand} className="h-14 lg:h-20 w-auto object-contain max-w-[24rem]" />
+                <img src={logoSrc} alt={brand} className="h-10 lg:h-12 w-auto object-contain max-w-[18rem]" />
               </motion.div>
             )}
             {showWordmark && brand && (
@@ -122,13 +122,13 @@ const FooterFieldWordmark = ({
               initial={reduce ? false : { scaleX: 0 }}
               animate={shown ? { scaleX: 1 } : undefined}
               transition={{ duration: kit.slow, ease: kit.ease, delay: 0.3 }}
-              className="mt-3 lg:mt-4 h-px origin-left bg-accent/70"
+              className="mt-[clamp(2rem,4vw,3.5rem)] h-px origin-left bg-accent/70"
             />
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 16 }}
               animate={shown ? { opacity: 1, y: 0 } : undefined}
               transition={{ duration: kit.base, ease: kit.ease, delay: 0.2 }}
-              className="grid grid-cols-1 gap-x-[var(--gap)] gap-y-10 pt-3 lg:pt-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
+              className="grid grid-cols-1 gap-x-[var(--gap)] gap-y-10 pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
             >
               <div className="flex min-w-0 flex-col">
                 {offices.map((office, index) => (
