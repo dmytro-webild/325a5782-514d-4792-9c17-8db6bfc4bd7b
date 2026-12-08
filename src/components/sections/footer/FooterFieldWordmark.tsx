@@ -131,8 +131,8 @@ const FooterFieldWordmark = ({
               className="grid grid-cols-1 gap-x-[var(--gap)] gap-y-10 pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
             >
               <div className="flex min-w-0 flex-col">
-                {offices.map((office, index) => (
-                  <p key={index} className="text-[length:var(--text-small)] lg:text-[0.95rem] font-medium leading-[1.25] tracking-[-0.02em] [overflow-wrap:anywhere]">
+                {offices.filter(Boolean).map((office, index) => (
+                  <p key={index} className="text-base lg:text-lg font-medium leading-[1.35] tracking-[-0.01em] [overflow-wrap:anywhere]">
                     {office}
                   </p>
                 ))}
