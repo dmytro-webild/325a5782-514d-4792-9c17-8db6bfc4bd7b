@@ -25,7 +25,7 @@ const HeroParticleIsland = ({
   description = "Know your land precisely. Field sensors, soil science and clear carbon reporting you can take to any auditor.",
   primaryButton = { text: "Let's talk", href: "#contact" },
   logoMarkSrc,
-  readoutValue = -8.3,
+  readoutValue,
   readoutUnit = "tCO2e",
   readoutCaption = "Verified removal 1.2 tCO2e, soil flux 0.57 ppm",
   scrollHint = "Scroll to discover",
@@ -40,10 +40,11 @@ const HeroParticleIsland = ({
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end start"] });
   const lift = useTransform(scrollYProgress, (p) => `${-115 * Math.min(1, Math.max(0, p / 0.45))}%`);
   const fade = useTransform(scrollYProgress, (p) => 1 - Math.min(1, Math.max(0, p / 0.35)));
-  const value = useMotionValue(reduce ? readoutValue : 0);
+  const value = useMotionValue(reduce ? (readoutValue ?? 0) : 0);
   const shown = useTransform(value, (v) => v.toFixed(1));
 
   useEffect(() => {
+    if (readoutValue === undefined) return;
     if (reduce) {
       value.set(readoutValue);
       return;
@@ -130,10 +131,12 @@ const HeroParticleIsland = ({
               </div>
             )}
             <motion.div {...rise(introDelay + 0.7)} className={logoMarkSrc ? "absolute left-[calc(100%+0.75rem)] top-[55%] flex w-max max-w-[13rem] flex-col items-start gap-[0.5rem]" : "flex w-max max-w-[13rem] flex-col items-start gap-[0.5rem]"}>
-              <div className="flex items-baseline gap-[0.3em] rounded-[calc(var(--radius)*0.5)] bg-deep-foreground px-[0.4rem] py-[0.2rem] font-mono text-[length:0.6875rem] uppercase leading-none tabular-nums text-deep">
-                <motion.p>{shown}</motion.p>
-                <p>{readoutUnit}</p>
-              </div>
+              {(readoutValue !== undefined || readoutUnit) && (
+                <div className="flex items-baseline gap-[0.3em] rounded-[calc(var(--radius)*0.5)] bg-deep-foreground px-[0.4rem] py-[0.2rem] font-mono text-[length:0.6875rem] uppercase leading-none tabular-nums text-deep">
+                  {readoutValue !== undefined && <motion.p>{shown}</motion.p>}
+                  {readoutUnit && <p>{readoutUnit}</p>}
+                </div>
+              )}
               {readoutCaption && (
                 <p className="hidden max-w-[12rem] rounded-[var(--radius)] bg-[color-mix(in_srgb,var(--deep)_78%,transparent)] px-[0.4rem] py-[0.3rem] font-mono text-[length:0.625rem] uppercase leading-[1.3] text-[color-mix(in_srgb,var(--deep-foreground)_88%,transparent)] backdrop-blur-sm lg:block">{readoutCaption}</p>
               )}
