@@ -10,6 +10,7 @@ type HeroParticleIslandProps = {
   title?: string;
   description?: string;
   primaryButton?: Button;
+  logoMarkSrc?: string;
   readoutValue?: number;
   readoutUnit?: string;
   readoutCaption?: string;
@@ -23,6 +24,7 @@ const HeroParticleIsland = ({
   title = "Where Field Science and Land Strategy Meet",
   description = "Know your land precisely. Field sensors, soil science and clear carbon reporting you can take to any auditor.",
   primaryButton = { text: "Let's talk", href: "#contact" },
+  logoMarkSrc = "https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655971-9ab14dt5.png",
   readoutValue = -8.3,
   readoutUnit = "tCO2e",
   readoutCaption = "Verified removal 1.2 tCO2e, soil flux 0.57 ppm",
@@ -104,7 +106,21 @@ const HeroParticleIsland = ({
           className="relative my-[clamp(1rem,3svh,2rem)] aspect-[3/2] w-full lg:absolute lg:inset-x-[6%] lg:top-[16%] lg:bottom-[22%] lg:my-0 lg:aspect-auto lg:w-auto"
         >
           <motion.div style={{ opacity: fade }} className="absolute left-[34%] top-[30%] w-[28%] [--foreground:var(--deep-foreground)] lg:left-[40%] lg:top-[32%] lg:w-[17%]">
-            <div data-hero-callout className="relative aspect-[4/3] w-full">
+            <div data-hero-callout className="relative aspect-[4/3] w-full flex items-center justify-center p-3 overflow-hidden">
+              {logoMarkSrc && (
+                <motion.div
+                  initial={reduce ? false : { opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.8, delay: introDelay + 0.5 }}
+                  className="relative z-[1] size-full flex items-center justify-center"
+                >
+                  <img
+                    src={logoMarkSrc}
+                    alt="Occident Capital Emblem"
+                    className="size-full object-contain drop-shadow-[0_4px_24px_rgba(201,148,42,0.35)]"
+                  />
+                </motion.div>
+              )}
               <motion.div
                 initial={reduce ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}

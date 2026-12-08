@@ -123,7 +123,7 @@ const AboutParticleMast = ({
                   className="absolute inset-x-[0.75rem] top-[8%] h-px bg-accent/60"
                 />
                 <div className="pointer-events-auto absolute left-[1.5rem] top-[0.25rem] flex items-center gap-[0.5rem]">
-                  <div className="size-[0.375rem] shrink-0 rounded-full bg-accent" />
+                  <img src="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655971-9ab14dt5.png" alt="" className="size-5 object-contain" />
                   <p className="whitespace-nowrap font-mono text-[length:var(--text-label)] uppercase leading-none text-accent">{scanLabel}</p>
                 </div>
                 <div className="pointer-events-auto absolute bottom-[0.25rem] right-[1.5rem] flex items-center gap-[0.75rem] whitespace-nowrap font-mono text-[length:var(--text-label)] uppercase leading-none">

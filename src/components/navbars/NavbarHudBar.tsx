@@ -78,7 +78,7 @@ const NavbarHudBar = ({
         <div className="mx-auto flex h-[4rem] w-[var(--container)] items-center justify-between gap-[var(--gap)] lg:h-[4.5rem]">
           <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.625rem]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.5rem] w-auto max-w-[9rem] object-contain" />
+              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[2rem] lg:h-[2.35rem] w-auto max-w-[14rem] object-contain" />
             ) : (
               <>
                 <div aria-hidden="true" className="grid size-[1.375rem] place-items-center rounded-full border border-deep-foreground">
@@ -137,7 +137,11 @@ const NavbarHudBar = ({
             className="fixed inset-0 z-[70] flex flex-col bg-deep px-[var(--gutter)] pb-[var(--gutter)] text-deep-foreground [--foreground:var(--deep-foreground)] [--primary:var(--deep-foreground)] [--primary-foreground:var(--deep)] min-[94.5rem]:hidden"
           >
             <div className="flex h-[4rem] shrink-0 items-center justify-between">
-              <p className="truncate text-[length:1.125rem] font-medium leading-none tracking-[-0.04em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
+              {logoSrc ? (
+                <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.75rem] w-auto max-w-[12rem] object-contain" />
+              ) : (
+                <p className="truncate text-[length:1.125rem] font-medium leading-none tracking-[-0.04em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
+              )}
               <button type="button" onClick={() => setOpen(false)} aria-label={closeText} className="flex size-[2.625rem] items-center justify-center rounded-[var(--radius)] border border-[color-mix(in_srgb,var(--deep-foreground)_22%,transparent)]">
                 <div aria-hidden="true" className="relative size-[1rem]">
                   <div className="absolute left-0 top-1/2 h-px w-full rotate-45 bg-current" />
