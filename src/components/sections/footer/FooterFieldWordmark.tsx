@@ -138,25 +138,6 @@ const FooterFieldWordmark = ({
                     {office}
                   </p>
                 ))}
-                {disclaimer && (
-                  <p className="mt-4 text-xs lg:text-xs leading-relaxed text-accent/60 [overflow-wrap:anywhere]">
-                    {disclaimer.includes("www.nmlsconsumeraccess.org") ? (
-                      <>
-                        {disclaimer.replace("www.nmlsconsumeraccess.org", "").trim()}{" "}
-                        <a
-                          href="https://www.nmlsconsumeraccess.org"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="underline transition-opacity hover:opacity-80"
-                        >
-                          www.nmlsconsumeraccess.org
-                        </a>
-                      </>
-                    ) : (
-                      disclaimer
-                    )}
-                  </p>
-                )}
               </div>
               <div className="grid min-w-0 grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
                 {columns.map((column, index) => (
@@ -175,7 +156,33 @@ const FooterFieldWordmark = ({
                 ))}
               </div>
             </motion.div>
-            <div className="mt-[clamp(3rem,6vw,4.5rem)] flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+            {disclaimer && (
+              <motion.div
+                initial={reduce ? false : { opacity: 0, y: 12 }}
+                animate={shown ? { opacity: 1, y: 0 } : undefined}
+                transition={{ duration: kit.base, ease: kit.ease, delay: 0.3 }}
+                className="mt-8 border-t border-accent/15 pt-6"
+              >
+                <p className="text-xs lg:text-xs leading-relaxed text-accent/60 [overflow-wrap:anywhere]">
+                  {disclaimer.includes("www.nmlsconsumeraccess.org") ? (
+                    <>
+                      {disclaimer.replace("www.nmlsconsumeraccess.org", "").trim()}{" "}
+                      <a
+                        href="https://www.nmlsconsumeraccess.org"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline transition-opacity hover:opacity-80"
+                      >
+                        www.nmlsconsumeraccess.org
+                      </a>
+                    </>
+                  ) : (
+                    disclaimer
+                  )}
+                </p>
+              </motion.div>
+            )}
+            <div className="mt-8 lg:mt-12 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
               {copyright && (
                 <div className="flex gap-[0.25em] text-[length:var(--text-small)] leading-[1.3] text-white/80">
                   <p aria-hidden="true">©</p>
