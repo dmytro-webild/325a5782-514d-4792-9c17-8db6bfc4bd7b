@@ -112,40 +112,40 @@ const Card = ({ item, index, total, layout, progress, scrubbed }: CardProps) => 
         "sticky top-[var(--stack-top)] h-[calc(var(--stack-row)-2*var(--stack-top))] origin-bottom overflow-hidden rounded-[var(--radius-card)] will-change-transform border border-border/60 bg-[color-mix(in_oklab,var(--card),var(--deep)_40%)] text-card-foreground shadow-2xl backdrop-blur-sm"
       )}
     >
-      <div className="relative flex h-full flex-col justify-between p-[clamp(1.25rem,2.5vw,2.5rem)]">
+      <div className="relative flex h-full flex-col justify-between p-4 sm:p-6 lg:p-[clamp(1.5rem,2.5vw,2.5rem)]">
         <CornerTicks />
         {layout === "split" ? (
-          <div className="grid h-full flex-1 grid-cols-1 gap-[clamp(1.25rem,2vw,2.5rem)] md:grid-cols-[1.1fr_1fr] lg:grid-cols-[1.2fr_1fr]">
-            <div className="flex flex-col justify-between gap-4 py-1">
-              <div className="flex flex-col gap-4">
+          <div className="flex flex-col justify-between h-full flex-1 gap-3 sm:gap-4 md:grid md:grid-cols-[1.1fr_1fr] md:gap-[clamp(1.25rem,2vw,2.5rem)]">
+            <div className="flex flex-col justify-between gap-3 sm:gap-4 py-0 sm:py-1">
+              <div className="flex flex-col gap-2.5 sm:gap-4">
                 <div className="flex items-center justify-between gap-3">
                   {item.label && (
-                    <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
+                    <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.7rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
                       {item.label}
                     </span>
                   )}
-                  <span className="font-mono text-[length:var(--text-label)] text-muted-foreground ml-auto">
+                  <span className="font-mono text-[0.75rem] sm:text-[length:var(--text-label)] text-muted-foreground ml-auto">
                     {counter}
                   </span>
                 </div>
-                <h3 className="text-balance text-[length:var(--text-h2)] leading-[1.05] tracking-[-0.03em] text-foreground font-normal">
+                <h3 className="text-balance text-xl sm:text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-foreground font-normal">
                   {item.title}
                 </h3>
                 {item.description && (
-                  <p className="max-w-[32em] text-pretty text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">
+                  <p className="max-w-[32em] text-pretty text-xs sm:text-sm md:text-[length:var(--text-body)] leading-relaxed text-muted-foreground line-clamp-3 sm:line-clamp-none">
                     {item.description}
                   </p>
                 )}
               </div>
 
-              <div className="pt-2">
+              <div className="pt-1 sm:pt-2">
                 <a href={item.linkHref ?? "#contact"} className="btn-secondary">
                   <span className="btn-label">{item.linkText ?? "Request Financing Terms"}</span>
                 </a>
               </div>
             </div>
 
-            <div className="relative min-h-[200px] md:min-h-0 flex-1 overflow-hidden rounded-[var(--radius-image)] border border-border/50">
+            <div className="relative h-36 sm:h-52 md:h-full w-full min-h-[120px] sm:min-h-[180px] md:min-h-0 flex-1 overflow-hidden rounded-[var(--radius-image)] border border-border/50 shrink-0 md:shrink">
               <Media
                 src={item.imageSrc}
                 alt={item.imageAlt ?? item.title}
@@ -168,23 +168,23 @@ const Card = ({ item, index, total, layout, progress, scrubbed }: CardProps) => 
               className="absolute inset-0 size-full object-cover"
             />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/25 to-black/80" />
-            <div className="relative flex h-full flex-col justify-between p-[clamp(1.5rem,3vw,2.5rem)] text-white">
+            <div className="relative flex h-full flex-col justify-between p-4 sm:p-6 lg:p-[clamp(1.5rem,3vw,2.5rem)] text-white">
               <div className="flex items-center justify-between gap-4">
                 {item.label && (
-                  <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
+                  <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.7rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
                     {item.label}
                   </span>
                 )}
-                <span className="font-mono text-[length:var(--text-label)] rounded-full bg-black/40 px-3 py-1 backdrop-blur-sm">
+                <span className="font-mono text-[0.75rem] sm:text-[length:var(--text-label)] rounded-full bg-black/40 px-3 py-1 backdrop-blur-sm">
                   {counter}
                 </span>
               </div>
               <div className="flex flex-col gap-3">
-                <h3 className="max-w-[18em] text-balance text-[length:var(--text-h2)] leading-[1.05] tracking-[-0.03em] text-white">
+                <h3 className="max-w-[18em] text-balance text-xl sm:text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-white">
                   {item.title}
                 </h3>
                 {item.description && (
-                  <p className="max-w-[30em] text-pretty text-[length:var(--text-body)] text-white/80">
+                  <p className="max-w-[30em] text-pretty text-xs sm:text-sm md:text-[length:var(--text-body)] text-white/80 line-clamp-3 sm:line-clamp-none">
                     {item.description}
                   </p>
                 )}
@@ -284,8 +284,8 @@ const StackingCards3D = ({
           ref={stackRef}
           style={
             {
-              "--stack-row": "90svh",
-              "--stack-top": "12svh",
+              "--stack-row": "clamp(34rem, 88svh, 92svh)",
+              "--stack-top": "clamp(3.5rem, 7svh, 12svh)",
               gridTemplateRows: `repeat(${Math.max(cardItems.length - 1, 0)}, var(--stack-row)) calc(var(--stack-row) - 2 * var(--stack-top))`,
             } as CSSProperties
           }
