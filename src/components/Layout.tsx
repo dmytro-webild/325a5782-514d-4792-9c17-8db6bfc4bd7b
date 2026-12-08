@@ -46,8 +46,8 @@ export default function Layout() {
           showWordmark={false}
           logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655970-x6brpiug.png"
           offices={[
-            "500 Park Avenue, Suite 1200, New York, NY 10022",
-            "Miami, FL"
+            "3031 N Rocky Point Dr W, Ste 600, Tampa, FL 33607",
+            ""
           ]}
           columns={[
             {
