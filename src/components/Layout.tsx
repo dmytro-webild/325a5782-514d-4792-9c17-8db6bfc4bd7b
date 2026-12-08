@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarHudBar
           brand="Occident Capital Advisors"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655970-x6brpiug.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796703759689-9qmahybk.png"
           navItems={[
             {
               name: "Debt Solutions",
@@ -44,7 +44,7 @@ export default function Layout() {
         <FooterFieldWordmark
           brand="Occident Capital Advisors"
           showWordmark={false}
-          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655970-x6brpiug.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796703759689-9qmahybk.png"
           offices={[
             "3031 N Rocky Point Dr W, Ste 600",
             "Tampa, FL 33607"
