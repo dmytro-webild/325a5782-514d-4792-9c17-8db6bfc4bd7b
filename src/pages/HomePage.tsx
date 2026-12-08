@@ -56,7 +56,7 @@ export default function HomePage() {
           meterUnit="%"
           readout={{
             label: "Total Commercial Debt Executed",
-            value: 5,
+            value: 1,
             suffix: "B+"
           }}
         />
