@@ -44,14 +44,14 @@
   --heading-weight: 500;
   --heading-tracking: -0.05em;
   --heading-leading: 0.95;
-  --text-display: clamp(2.25rem, 1.4143rem + 3.429vw, 4.5rem);
-  --text-h1: clamp(2.25rem, 1.4143rem + 3.429vw, 4.5rem);
-  --text-h2: clamp(2.25rem, 1.7857rem + 1.905vw, 3.5rem);
-  --text-h3: clamp(1.75rem, 1.4714rem + 1.143vw, 2.5rem);
-  --text-body-lg: clamp(1.5rem, 1.3143rem + 0.762vw, 2rem);
-  --text-body: clamp(1rem, 0.8143rem + 0.762vw, 1.5rem);
-  --text-small: 0.875rem;
-  --text-label: 0.875rem;
+  --text-display: clamp(2.5rem, 1.5rem + 3.8vw, 4.5rem);
+  --text-h1: clamp(2.5rem, 1.5rem + 3.8vw, 4.5rem);
+  --text-h2: clamp(2.375rem, 1.85rem + 2.2vw, 3.5rem);
+  --text-h3: clamp(1.875rem, 1.5rem + 1.3vw, 2.5rem);
+  --text-body-lg: clamp(1.625rem, 1.35rem + 0.9vw, 2rem);
+  --text-body: clamp(1.125rem, 0.9rem + 0.9vw, 1.5rem);
+  --text-small: 0.9375rem;
+  --text-label: 0.9375rem;
   --label-tracking: 0em;
   --label-case: uppercase;
 

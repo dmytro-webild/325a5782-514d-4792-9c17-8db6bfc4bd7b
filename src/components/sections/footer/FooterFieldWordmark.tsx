@@ -163,7 +163,7 @@ const FooterFieldWordmark = ({
                 transition={{ duration: kit.base, ease: kit.ease, delay: 0.3 }}
                 className="mt-8 border-t border-accent/15 pt-6"
               >
-                <p className="text-xs lg:text-xs leading-relaxed text-accent/60 [overflow-wrap:anywhere]">
+                <p className="text-sm leading-relaxed text-accent/60 [overflow-wrap:anywhere]">
                   {disclaimer.includes("www.nmlsconsumeraccess.org") ? (
                     <>
                       {disclaimer.replace("www.nmlsconsumeraccess.org", "").trim()}{" "}
