@@ -181,7 +181,7 @@ export default function HomePage() {
             },
             {
               title: "What loan sizes and deal structures do you handle?",
-              description: "We handle commercial debt transactions ranging from $5M to $250M+, structuring senior term debt, bridge financing, ground-up construction loans, mezzanine debt, preferred equity, and equipment/asset-backed facilities."
+              description: "We handle commercial debt transactions ranging from $1M to $250M+, structuring senior term debt, bridge financing, ground-up construction loans, mezzanine debt, preferred equity, and equipment/asset-backed facilities."
             },
             {
               title: "What property types and corporate business sectors qualify?",
