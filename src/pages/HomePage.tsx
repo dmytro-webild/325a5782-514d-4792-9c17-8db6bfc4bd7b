@@ -24,8 +24,6 @@ export default function HomePage() {
             text: "Explore Debt Solutions",
             href: "#services"
           }}
-          readoutUnit="$1B+"
-          readoutCaption="Commercial debt placed across business & CRE assets"
           scrollHint="Scroll to explore"
           introDelay={1.4}
         />
