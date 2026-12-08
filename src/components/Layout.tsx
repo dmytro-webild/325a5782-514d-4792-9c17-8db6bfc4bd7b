@@ -49,6 +49,7 @@ export default function Layout() {
             "3031 N Rocky Point Dr W, Ste 600",
             "Tampa, FL 33607"
           ]}
+          disclaimer="Information on this website is for general informational purposes only and does not constitute an offer to sell, a solicitation to buy, or a recommendation regarding any security, investment product, or lending arrangement. Nothing herein should be construed as investment, legal, tax, or financial advice, and users should consult their own advisers. Any strategies, projections, or forward‑looking statements are inherently uncertain and actual results may differ materially. Occident Capital Advisors, LLC does not solicit capital, provide individualized investment advice, or conduct financial transactions through social media or encrypted messaging platforms, and any communication appearing to originate from our firm outside official channels may be fraudulent. Various lending activities, provided in partnership with Castle Rock Capital Funding, LLC (NMLS 2318381), referenced herein are subject to credit approval, underwriting standards, and applicable laws. Equal Housing Opportunity. Use of this site constitutes acceptance of these terms and associated limitations.  www.nmlsconsumeraccess.org"
           columns={[
             {
               title: "Business Debt",
