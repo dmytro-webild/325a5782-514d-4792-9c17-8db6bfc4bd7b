@@ -197,7 +197,7 @@ export default function HomePage() {
             },
             {
               title: "How does Occident Capital Advisors differ from traditional commercial brokers?",
-              description: "We operate as institutional advisory partners, utilizing lender-grade underwriting models and direct relationships with over 150 bank, private debt fund, agency, and insurance lenders nationwide to secure optimal rate structures and flexible covenants."
+              description: "We operate as institutional advisory partners, utilizing lender-grade underwriting models and direct relationships with bank, private debt fund, agency, and insurance lenders nationwide to secure optimal rate structures and flexible covenants."
             }
           ]}
         />
