@@ -88,7 +88,7 @@ export default function HomePage() {
             {
               label: "Business Owners",
               title: "Owner-Occupied Real Estate Financing",
-              imageSrc: "https://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13631.jpg",
+              imageSrc: "https://images.pexels.com/photos/8460160/pexels-photo-8460160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=8460160",
               imageAlt: "Photo of metal texture pattern",
               description: "Long-term fixed-rate financing for operating business owners purchasing, constructing, or refinancing their own commercial facilities."
             },
