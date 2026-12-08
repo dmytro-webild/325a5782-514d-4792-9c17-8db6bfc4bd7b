@@ -121,10 +121,6 @@ export default function Layout() {
                 {
                   text: "Advisory FAQs",
                   href: "#faq"
-                },
-                {
-                  text: "contact@occidentcap.com",
-                  href: "mailto:contact@occidentcap.com"
                 }
               ]
             }
