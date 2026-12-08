@@ -120,19 +120,19 @@ const Card = ({ item, index, total, layout, progress, scrubbed }: CardProps) => 
               <div className="flex flex-col gap-2.5 sm:gap-4">
                 <div className="flex items-center justify-between gap-3">
                   {item.label && (
-                    <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.7rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
+                    <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.8125rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
                       {item.label}
                     </span>
                   )}
-                  <span className="font-mono text-[0.75rem] sm:text-[length:var(--text-label)] text-muted-foreground ml-auto">
+                  <span className="font-mono text-[0.8125rem] sm:text-[length:var(--text-label)] text-muted-foreground ml-auto">
                     {counter}
                   </span>
                 </div>
-                <h3 className="text-balance text-xl sm:text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-foreground font-normal">
+                <h3 className="text-balance text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-foreground font-normal">
                   {item.title}
                 </h3>
                 {item.description && (
-                  <p className="max-w-[32em] text-pretty text-xs sm:text-sm md:text-[length:var(--text-body)] leading-relaxed text-muted-foreground line-clamp-3 sm:line-clamp-none">
+                  <p className="max-w-[32em] text-pretty text-sm sm:text-base md:text-[length:var(--text-body)] leading-relaxed text-muted-foreground line-clamp-3 sm:line-clamp-none">
                     {item.description}
                   </p>
                 )}
@@ -171,20 +171,20 @@ const Card = ({ item, index, total, layout, progress, scrubbed }: CardProps) => 
             <div className="relative flex h-full flex-col justify-between p-4 sm:p-6 lg:p-[clamp(1.5rem,3vw,2.5rem)] text-white">
               <div className="flex items-center justify-between gap-4">
                 {item.label && (
-                  <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.7rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
+                  <span className="rounded-[var(--radius)] bg-accent px-2 py-1 font-mono text-[0.8125rem] sm:text-[length:var(--text-label)] uppercase leading-none text-accent-foreground font-semibold">
                     {item.label}
                   </span>
                 )}
-                <span className="font-mono text-[0.75rem] sm:text-[length:var(--text-label)] rounded-full bg-black/40 px-3 py-1 backdrop-blur-sm">
+                <span className="font-mono text-[0.8125rem] sm:text-[length:var(--text-label)] rounded-full bg-black/40 px-3 py-1 backdrop-blur-sm">
                   {counter}
                 </span>
               </div>
               <div className="flex flex-col gap-3">
-                <h3 className="max-w-[18em] text-balance text-xl sm:text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-white">
+                <h3 className="max-w-[18em] text-balance text-2xl md:text-[length:var(--text-h2)] leading-[1.1] md:leading-[1.05] tracking-[-0.02em] md:tracking-[-0.03em] text-white">
                   {item.title}
                 </h3>
                 {item.description && (
-                  <p className="max-w-[30em] text-pretty text-xs sm:text-sm md:text-[length:var(--text-body)] text-white/80 line-clamp-3 sm:line-clamp-none">
+                  <p className="max-w-[30em] text-pretty text-sm sm:text-base md:text-[length:var(--text-body)] text-white/80 line-clamp-3 sm:line-clamp-none">
                     {item.description}
                   </p>
                 )}
