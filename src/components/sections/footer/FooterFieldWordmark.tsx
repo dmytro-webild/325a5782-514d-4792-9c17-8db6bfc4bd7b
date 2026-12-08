@@ -14,6 +14,7 @@ type FooterColumn = { title?: string; links: FooterLink[] };
 
 type FooterFieldWordmarkProps = {
   brand?: string;
+  logoSrc?: string;
   offices?: string[];
   columns?: FooterColumn[];
   copyright?: string;
@@ -26,6 +27,7 @@ type FooterFieldWordmarkProps = {
 
 const FooterFieldWordmark = ({
   brand = "mossline",
+  logoSrc,
   offices = ["Portland, Oregon", "Bend, Oregon"],
   columns = [
     { title: "Company", links: [{ text: "About", href: "#about" }, { text: "Contact", href: "#contact" }] },
@@ -94,6 +96,16 @@ const FooterFieldWordmark = ({
           )}
           <div className="relative mx-auto flex w-[var(--container)] flex-col">
             <h2 className="sr-only">{brand}</h2>
+            {logoSrc && (
+              <motion.div
+                initial={reduce ? false : { opacity: 0, y: 10 }}
+                animate={shown ? { opacity: 1, y: 0 } : undefined}
+                transition={{ duration: kit.base, ease: kit.ease }}
+                className="mb-4"
+              >
+                <img src={logoSrc} alt={brand} className="h-10 lg:h-12 w-auto object-contain max-w-[18rem]" />
+              </motion.div>
+            )}
             <motion.div
               initial={reduce ? false : { clipPath: "inset(100% 0% 0% 0%)", y: "6%" }}
               animate={shown ? { clipPath: "inset(0% 0% 0% 0%)", y: "0%" } : undefined}

@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarHudBar
           brand="Occident Capital Advisors"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655970-x6brpiug.png"
           navItems={[
             {
               name: "Debt Solutions",
@@ -42,6 +43,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterFieldWordmark
           brand="Occident Capital Advisors"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655970-x6brpiug.png"
           offices={[
             "500 Park Avenue, Suite 1200, New York, NY 10022",
             "Miami, FL"
