@@ -132,7 +132,7 @@ const FooterFieldWordmark = ({
             >
               <div className="flex min-w-0 flex-col">
                 {offices.map((office, index) => (
-                  <p key={index} className="text-balance text-[length:var(--text-body-lg)] font-medium leading-[0.95] tracking-[-0.03em] [overflow-wrap:anywhere]">
+                  <p key={index} className="text-balance text-[length:var(--text-body)] font-medium leading-[0.95] tracking-[-0.03em] [overflow-wrap:anywhere]">
                     {office}
                   </p>
                 ))}
