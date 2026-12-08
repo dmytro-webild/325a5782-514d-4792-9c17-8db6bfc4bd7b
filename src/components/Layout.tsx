@@ -130,8 +130,8 @@ export default function Layout() {
           ]}
           copyright="© 2026 Occident Capital Advisors. All rights reserved."
           backToTop="Back to top"
-          imageSrc="https://img.b2bpic.net/free-photo/modern-hotel-lobby-with-hallway-office-lounge-room_1262-12372.jpg"
-          imageAlt="Modern hotel lobby with hallway or office lounge room."
+          imageSrc="https://img.b2bpic.net/free-photo/building-night_1127-3365.jpg"
+          imageAlt="Building in the night"
           ariaLabel="Site footer"
         />
       </footer>
