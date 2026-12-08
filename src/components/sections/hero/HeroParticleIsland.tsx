@@ -24,7 +24,7 @@ const HeroParticleIsland = ({
   title = "Where Field Science and Land Strategy Meet",
   description = "Know your land precisely. Field sensors, soil science and clear carbon reporting you can take to any auditor.",
   primaryButton = { text: "Let's talk", href: "#contact" },
-  logoMarkSrc = "https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796688655971-9ab14dt5.png",
+  logoMarkSrc,
   readoutValue = -8.3,
   readoutUnit = "tCO2e",
   readoutCaption = "Verified removal 1.2 tCO2e, soil flux 0.57 ppm",
@@ -106,8 +106,8 @@ const HeroParticleIsland = ({
           className="relative my-[clamp(1rem,3svh,2rem)] aspect-[3/2] w-full lg:absolute lg:inset-x-[6%] lg:top-[16%] lg:bottom-[22%] lg:my-0 lg:aspect-auto lg:w-auto"
         >
           <motion.div style={{ opacity: fade }} className="absolute left-[34%] top-[30%] w-[28%] [--foreground:var(--deep-foreground)] lg:left-[40%] lg:top-[32%] lg:w-[17%]">
-            <div data-hero-callout className="relative aspect-[4/3] w-full flex items-center justify-center p-3 overflow-hidden">
-              {logoMarkSrc && (
+            {logoMarkSrc && (
+              <div data-hero-callout className="relative aspect-[4/3] w-full flex items-center justify-center p-3 overflow-hidden">
                 <motion.div
                   initial={reduce ? false : { opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
@@ -120,16 +120,16 @@ const HeroParticleIsland = ({
                     className="size-full object-contain drop-shadow-[0_4px_24px_rgba(201,148,42,0.35)]"
                   />
                 </motion.div>
-              )}
-              <motion.div
-                initial={reduce ? false : { opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: introDelay + 0.6 }}
-                className="absolute inset-0 border border-[color-mix(in_srgb,var(--deep-foreground)_22%,transparent)]"
-              />
-              <CornerTicks show delay={reduce ? 0 : introDelay + 0.5} />
-            </div>
-            <motion.div {...rise(introDelay + 0.7)} className="absolute left-[calc(100%+0.75rem)] top-[55%] flex w-max max-w-[13rem] flex-col items-start gap-[0.5rem]">
+                <motion.div
+                  initial={reduce ? false : { opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.6, delay: introDelay + 0.6 }}
+                  className="absolute inset-0 border border-[color-mix(in_srgb,var(--deep-foreground)_22%,transparent)]"
+                />
+                <CornerTicks show delay={reduce ? 0 : introDelay + 0.5} />
+              </div>
+            )}
+            <motion.div {...rise(introDelay + 0.7)} className={logoMarkSrc ? "absolute left-[calc(100%+0.75rem)] top-[55%] flex w-max max-w-[13rem] flex-col items-start gap-[0.5rem]" : "flex w-max max-w-[13rem] flex-col items-start gap-[0.5rem]"}>
               <div className="flex items-baseline gap-[0.3em] rounded-[calc(var(--radius)*0.5)] bg-deep-foreground px-[0.4rem] py-[0.2rem] font-mono text-[length:0.6875rem] uppercase leading-none tabular-nums text-deep">
                 <motion.p>{shown}</motion.p>
                 <p>{readoutUnit}</p>
