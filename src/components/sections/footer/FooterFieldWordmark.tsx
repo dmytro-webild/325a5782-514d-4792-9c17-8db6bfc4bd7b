@@ -16,6 +16,9 @@ type FooterFieldWordmarkProps = {
   brand?: string;
   showWordmark?: boolean;
   logoSrc?: string;
+  secondaryLogoSrc?: string;
+  secondaryLogoHref?: string;
+  secondaryLogoAlt?: string;
   offices?: string[];
   description?: string;
   disclaimer?: string;
@@ -32,6 +35,9 @@ const FooterFieldWordmark = ({
   brand = "Occident Capital Advisors",
   showWordmark = false,
   logoSrc,
+  secondaryLogoSrc,
+  secondaryLogoHref = "https://wesai.io/",
+  secondaryLogoAlt = "WesAI",
   offices = ["500 Park Ave, New York, NY"],
   description,
   disclaimer,
@@ -102,14 +108,31 @@ const FooterFieldWordmark = ({
           )}
           <div className="relative mx-auto flex w-[var(--container)] flex-col">
             <h2 className="sr-only">{brand}</h2>
-            {logoSrc && (
+            {(logoSrc || secondaryLogoSrc) && (
               <motion.div
                 initial={reduce ? false : { opacity: 0, y: 10 }}
                 animate={shown ? { opacity: 1, y: 0 } : undefined}
                 transition={{ duration: kit.base, ease: kit.ease }}
-                className="mb-2 lg:mb-3"
+                className="mb-2 lg:mb-3 flex flex-wrap items-center justify-between gap-4"
               >
-                <img src={logoSrc} alt={brand} className="h-16 lg:h-20 w-auto object-contain max-w-[24rem]" />
+                {logoSrc && (
+                  <img src={logoSrc} alt={brand} className="h-16 lg:h-20 w-auto object-contain max-w-[24rem]" />
+                )}
+                {secondaryLogoSrc && (
+                  <a
+                    href={secondaryLogoHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center transition-opacity duration-[var(--dur-fast)] hover:opacity-80"
+                    aria-label={secondaryLogoAlt}
+                  >
+                    <img
+                      src={secondaryLogoSrc}
+                      alt={secondaryLogoAlt}
+                      className="h-8 lg:h-10 w-auto object-contain max-w-[12rem]"
+                    />
+                  </a>
+                )}
               </motion.div>
             )}
             {showWordmark && brand && (
