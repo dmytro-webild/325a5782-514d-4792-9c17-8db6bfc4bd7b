@@ -129,7 +129,7 @@ const FooterFieldWordmark = ({
                     <img
                       src={secondaryLogoSrc}
                       alt={secondaryLogoAlt}
-                      className="h-8 lg:h-10 w-auto object-contain max-w-[12rem]"
+                      className="h-14 lg:h-18 w-auto object-contain max-w-[18rem]"
                     />
                   </a>
                 )}
