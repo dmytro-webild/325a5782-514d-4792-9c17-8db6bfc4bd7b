@@ -45,6 +45,9 @@ export default function Layout() {
           brand="Occident Capital Advisors"
           showWordmark={false}
           logoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796703759689-9qmahybk.png"
+          secondaryLogoSrc="https://storage.googleapis.com/webild/users/user_3MwnkJfH29WHu8CWnsolPhpDo0Y/uploaded-1796776364021-c8fgqiw1.png"
+          secondaryLogoHref="https://wesai.io/"
+          secondaryLogoAlt="WesAI"
           offices={[
             "3031 N Rocky Point Dr W, Ste 600",
             "Tampa, FL 33607"
